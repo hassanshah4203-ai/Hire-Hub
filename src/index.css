@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* Global styles for bright colors */
+:root {
+  --primary-bright: #3b82f6; /* Bright Blue */
+  --secondary-bright: #ec4899; /* Bright Pink */
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
